@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Local SEO Meta Tags -->
+    <title>Sejati Digital Printing &amp; Foto | Printing Solo &amp; Percetakan Wonogiri</title>
+    <link rel="icon" href="6.jpg" type="image/jpeg">
+    <meta name="description" content="Pusat digital printing Solo, printing solo terpercaya, dan percetakan Wonogiri. Melayani cetak banner MMT, stiker kemasan, print A3+, kaos DTF, lanyard, ID card, dan foto studio. Order cepat via WhatsApp di 4 cabang kami!">
+    <meta name="keywords" content="printing solo, digital printing solo, percetakan wonogiri, cetak banner solo, stiker kemasan solo, print A3+ solo, kaos DTF solo, foto studio solo, Sejati Digital Printing & Foto">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://sejatidigitalprinting.pages.dev/">
+    <link rel="icon" type="image/jpeg" href="6.jpg">
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Sejati Digital Printing & Foto | Printing Solo & Percetakan Wonogiri">
+    <meta property="og:description" content="Digital printing & foto studio andalan di Solo Raya & Wonogiri. Cetak banner, stiker, A3+, kaos DTF, lanyard, & pas foto cepat via WhatsApp.">
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            primary: '#2E7D32',   // Leaf green primary
+                            hover: '#4CAF50',     // Leaf green hover
+                            tint: '#E8F5E9',      // Soft green tint
+                            dark: '#1B5E20',      // Deeper green accent
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- LocalBusiness JSON-LD Schema Markup for All 4 Branches -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://sejatidigitalprinting.pages.dev/#sumber",
+          "name": "Sejati Digital Printing & Foto – Sumber",
+          "description": "Layanan digital printing Solo area Surakarta – Sumber, Banjarsari. Cetak banner MMT, stiker kemasan, digital print A3+, kaos DTF, lanyard, dan foto studio.",
+          "url": "https://sejatidigitalprinting.pages.dev/#cabang",
+          "telephone": "+62882003849404",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jl. Letjen Suprapto No. 51, Sumber, Banjarsari",
+            "addressLocality": "Kota Surakarta",
+            "addressRegion": "Jawa Tengah",
+            "addressCountry": "ID"
+          },
+          "areaServed": ["Surakarta", "Solo Raya"],
+          "priceRange": "Rp",
+          "paymentAccepted": "Cash, QRIS, E-Wallet, Bank Transfer (BCA)"
+        },
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://sejatidigitalprinting.pages.dev/#nusukan",
+          "name": "Sejati Digital Printing & Foto – Nusukan / Ngemplak",
+          "description": "Layanan printing Solo area Surakarta – Nusukan, Banjarsari. Cetak spanduk, stiker vinyl/chromo, print A3+, sablon DTF, dan pas foto.",
+          "url": "https://sejatidigitalprinting.pages.dev/#cabang",
+          "telephone": "+6285716177174",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jl. Letjend Sutoyo No. 31, Nusukan, Banjarsari",
+            "addressLocality": "Kota Surakarta",
+            "addressRegion": "Jawa Tengah",
+            "addressCountry": "ID"
+          },
+          "areaServed": ["Surakarta", "Solo Raya"],
+          "priceRange": "Rp",
+          "paymentAccepted": "Cash, QRIS, E-Wallet, Bank Transfer (BCA)"
+        },
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://sejatidigitalprinting.pages.dev/#pasar-kliwon",
+          "name": "Sejati Digital Printing & Foto – Pasar Kliwon",
+          "description": "Digital printing Solo area Surakarta – Pasar Kliwon. Solusi cetak cepat banner, stiker, brosur A3+, kartu nama, ID card, dan foto studio.",
+          "url": "https://sejatidigitalprinting.pages.dev/#cabang",
+          "telephone": "+62881080168163",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jl. Kapten Mulyadi No. 237, Ps. Kliwon, Kec. Ps. Kliwon",
+            "addressLocality": "Kota Surakarta",
+            "addressRegion": "Jawa Tengah",
+            "postalCode": "57133",
+            "addressCountry": "ID"
+          },
+          "areaServed": ["Surakarta", "Solo Raya"],
+          "priceRange": "Rp",
+          "paymentAccepted": "Cash, QRIS, E-Wallet, Bank Transfer (BCA)"
+        },
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://sejatidigitalprinting.pages.dev/#wonogiri",
+          "name": "Sampurna Digital Printing & Foto",
+          "description": "Percetakan Wonogiri dan foto studio lengkap di Wonogiri Regency, Jawa Tengah. Melayani cetak MMT/banner, stiker kemasan, print A3+, kaos DTF, lanyard, dan pas foto.",
+          "url": "https://sejatidigitalprinting.pages.dev/#cabang",
+          "telephone": "+6281227940438",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Wonogiri Regency",
+            "addressRegion": "Jawa Tengah",
+            "addressCountry": "ID"
+          },
+          "areaServed": ["Wonogiri", "Jawa Tengah"],
+          "priceRange": "Rp",
+          "paymentAccepted": "Cash, QRIS, E-Wallet, Bank Transfer (BCA)"
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        /* Smooth FAQ accordion animation */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+        .faq-icon {
+            transition: transform 0.25s ease;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-brand-tint selection:text-brand-primary">
+
+    <!-- 1. STICKY NAVBAR -->
+    <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Brand Logo (Unmodified) -->
+                <a href="#" class="flex items-center gap-3 group" aria-label="Sejati Digital Printing & Foto">
+                    <div class="bg-black rounded-xl px-2.5 py-1.5 shadow-sm flex items-center justify-center border border-slate-800">
+                        <img src="1.jpg" alt="Sejati Digital Printing & Foto Logo" class="h-10 w-auto object-contain block">
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                    <a href="#layanan" class="hover:text-brand-primary transition-colors">Layanan</a>
+                    <a href="#cabang" class="hover:text-brand-primary transition-colors">Cabang</a>
+                    <a href="#pembayaran" class="hover:text-brand-primary transition-colors">Pembayaran</a>
+                    <a href="#faq" class="hover:text-brand-primary transition-colors">FAQ</a>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="openOrderModal()" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl text-sm font-semibold text-brand-primary bg-brand-tint hover:bg-green-100 transition-colors">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+                        </svg>
+                        Buat Pesan WA
+                    </button>
+                    <a href="#cabang" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-brand-primary hover:bg-brand-hover shadow-sm transition-all">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.01c-.24.67-1.38 1.28-1.91 1.36-.49.07-1.12.1-1.8-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.18-4.92-4.37-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.38.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 1.99.89 2.13.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.72-.84.91-1.12.19-.29.38-.24.64-.14.26.1 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.7-.17 1.37z"/>
+                        </svg>
+                        Order via WA
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. HERO SECTION -->
+        <section class="relative overflow-hidden bg-gradient-to-b from-brand-tint/60 via-white to-white pt-12 pb-16 md:pt-20 md:pb-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <!-- Local Badge -->
+                <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-brand-tint text-brand-primary text-xs sm:text-sm font-semibold mb-6 border border-green-200/70">
+                    <span class="w-6 h-6 rounded-full bg-black flex items-center justify-center overflow-hidden shrink-0">
+                        <img src="6.jpg" alt="Sejati Icon" class="w-5 h-5 object-contain">
+                    </span>
+                    4 Cabang Aktif di Surakarta (Solo Raya) &amp; Wonogiri
+                </div>
+
+                <!-- Strong Local SEO H1 -->
+                <h1 class="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight max-w-4xl mx-auto leading-tight">
+                    Digital Printing &amp; Foto Studio Andalan di Solo Raya &amp; Wonogiri
+                </h1>
+
+                <!-- Concise Indonesian Value Proposition -->
+                <p class="mt-5 text-base sm:text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                    Cetak cepat, warna tajam, dan harga transparan untuk kebutuhan bisnis, event, hingga personal. Kirim file desain Anda dan order langsung melalui WhatsApp cabang terdekat.
+                </p>
+
+                <!-- 4 Quick-Action Branch Pills -->
+                <div class="mt-9">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Pilih Cabang untuk Order Cepat via WhatsApp</p>
+                    <div class="flex flex-wrap items-center justify-center gap-3">
+                        <a href="https://wa.me/62882003849404?text=Halo%20Admin%20Sejati%20Sumber%2C%20saya%20mau%20tanya%20order%20cetak%2Ffoto." target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white border border-slate-200 shadow-sm hover:border-brand-primary hover:bg-brand-tint hover:text-brand-primary text-slate-700 font-semibold text-sm transition-all">
+                            <span class="w-2 h-2 rounded-full bg-brand-hover"></span>
+                            Cabang Sumber
+                        </a>
+                        <a href="https://wa.me/6285716177174?text=Halo%20Admin%20Sejati%20Nusukan%20%2F%20Ngemplak%2C%20saya%20mau%20tanya%20order%20cetak%2Ffoto." target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white border border-slate-200 shadow-sm hover:border-brand-primary hover:bg-brand-tint hover:text-brand-primary text-slate-700 font-semibold text-sm transition-all">
+                            <span class="w-2 h-2 rounded-full bg-brand-hover"></span>
+                            Cabang Nusukan
+                        </a>
+                        <a href="https://wa.me/62881080168163?text=Halo%20Admin%20Sejati%20Pasar%20Kliwon%2C%20saya%20mau%20tanya%20order%20cetak%2Ffoto." target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white border border-slate-200 shadow-sm hover:border-brand-primary hover:bg-brand-tint hover:text-brand-primary text-slate-700 font-semibold text-sm transition-all">
+                            <span class="w-2 h-2 rounded-full bg-brand-hover"></span>
+                            Cabang Pasar Kliwon
+                        </a>
+                        <a href="https://wa.me/6281227940438?text=Halo%20Admin%20Sampurna%20Wonogiri%2C%20saya%20mau%20tanya%20order%20cetak%2Ffoto." target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white border border-slate-200 shadow-sm hover:border-brand-primary hover:bg-brand-tint hover:text-brand-primary text-slate-700 font-semibold text-sm transition-all">
+                            <span class="w-2 h-2 rounded-full bg-brand-hover"></span>
+                            Cabang Wonogiri
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Interactive Order Message Generator CTA -->
+                <div class="mt-7">
+                    <button type="button" onclick="openOrderModal()" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-brand-primary text-white font-semibold text-sm sm:text-base shadow-md hover:bg-brand-hover transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/>
+                        </svg>
+                        Buat Format Pesan WhatsApp Otomatis
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SERVICES SECTION -->
+        <section id="layanan" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12 md:mb-16">
+                    <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Solusi Cetak &amp; Foto</span>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-slate-900 mt-2">Layanan Utama Kami</h2>
+                    <p class="text-slate-600 mt-3 text-base">
+                        Mendukung kebutuhan promosi UMKM, instansi, sekolah, hingga acara pribadi di Solo Raya dan Wonogiri dengan hasil cetak tajam dan rapi.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                    <!-- Service 1: Banner, MMT & X-Banner -->
+                    <div class="group p-6 md:p-7 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-brand-hover/50 transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-brand-tint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16M4 5v10a2 2 0 002 2h12a2 2 0 002-2V5M8 21l4-4 4 4"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-slate-900 mb-2">Cetak Banner, MMT &amp; X-Banner</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Spanduk promosi, baliho, backdrop acara, roll-up, dan X-banner berbahan berkualitas dengan warna cerah dan tahan cuaca untuk kebutuhan indoor maupun outdoor.
+                        </p>
+                    </div>
+
+                    <!-- Service 2: Stiker Kemasan -->
+                    <div class="group p-6 md:p-7 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-brand-hover/50 transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-brand-tint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-slate-900 mb-2">Stiker Kemasan (Chromo, Vinyl, Kiss Cut / Die Cut)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Tingkatkan nilai jual produk UMKM Anda dengan label stiker tahan air (vinyl) atau ekonomis (chromo) lengkap dengan potong pola presisi kiss cut maupun die cut.
+                        </p>
+                    </div>
+
+                    <!-- Service 3: Digital Print A3+ -->
+                    <div class="group p-6 md:p-7 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-brand-hover/50 transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-brand-tint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-slate-900 mb-2">Digital Print A3+</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Cetak brosur, poster, kartu nama, katalog menu, sertifikat, dan undangan dengan akurasi warna tinggi pada berbagai pilihan kertas tebal maupun art paper.
+                        </p>
+                    </div>
+
+                    <!-- Service 4: Cetak Kaos DTF -->
+                    <div class="group p-6 md:p-7 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-brand-hover/50 transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-brand-tint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 6l4-2 5 2 5-2 4 2-2 5-2-1v10H7V10l-2 1L3 6z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-slate-900 mb-2">Cetak Kaos DTF</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Sablon digital Direct-to-Film (DTF) full color dengan detail tajam, lentur, dan awet untuk kaos komunitas, seragam event, maupun merchandise custom satuan &amp; grosir.
+                        </p>
+                    </div>
+
+                    <!-- Service 5: Lanyard, ID Card & Merchandise -->
+                    <div class="group p-6 md:p-7 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-brand-hover/50 transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-brand-tint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-slate-900 mb-2">Lanyard, ID Card &amp; Merchandise</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Perlengkapan kantor, panitia, dan sekolah seperti tali lanyard printing, ID card PVC, serta beragam merchandise custom yang rapi dan profesional.
+                        </p>
+                    </div>
+
+                    <!-- Service 6: Foto Studio -->
+                    <div class="group p-6 md:p-7 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-brand-hover/50 transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-brand-tint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-slate-900 mb-2">Foto Studio (Pas Foto &amp; Studio)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Layanan pas foto resmi (KTP, ijazah, lamaran kerja), foto studio keluarga/grup, serta cetak foto berbagai ukuran dengan hasil jernih dan natural.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. BRANCHES SECTION -->
+        <section id="cabang" class="py-16 md:py-24 bg-slate-50 border-y border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12 md:mb-16">
+                    <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Lokasi &amp; Kontak</span>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-slate-900 mt-2">Pilih Cabang Terdekat</h2>
+                    <p class="text-slate-600 mt-3 text-base">
+                        Kami hadir di 3 titik strategis Kota Surakarta (Solo) dan 1 cabang di Kabupaten Wonogiri untuk melayani pesanan lebih cepat.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                    <!-- Branch 1: Sumber -->
+                    <article class="flex flex-col justify-between p-6 md:p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div>
+                            <div class="flex items-start justify-between gap-4 mb-4">
+                                <div>
+                                    <span class="inline-block px-2.5 py-1 rounded-md bg-brand-tint text-brand-primary text-xs font-semibold mb-2">Surakarta – Sumber, Banjarsari</span>
+                                    <h3 class="font-display text-xl font-bold text-slate-900">Cabang Sumber</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">Sejati Digital Printing &amp; Foto – Sumber</p>
+                                </div>
+                            </div>
+                            <p class="text-slate-600 text-sm flex items-start gap-2.5 leading-relaxed mb-6">
+                                <svg class="w-5 h-5 text-brand-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                <span>Jl. Letjen Suprapto No. 51, Sumber, Banjarsari, Kota Surakarta</span>
+                            </p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-slate-100">
+                            <a href="https://wa.me/62882003849404?text=Halo%20Admin%20Sejati%20Sumber%2C%20saya%20mau%20tanya%20order%20cetak%2Ffoto." target="_blank" rel="noopener noreferrer"
+                               class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm transition-colors">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+                                Order via WA Sumber
+                            </a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Sejati+Digital+Printing+%26+Foto+Jl.+Letjen+Suprapto+No.+51+Sumber+Banjarsari+Surakarta" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition-colors">
+                                Google Maps
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Branch 2: Nusukan / Ngemplak -->
+                    <article class="flex flex-col justify-between p-6 md:p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div>
+                            <div class="flex items-start justify-between gap-4 mb-4">
+                                <div>
+                                    <span class="inline-block px-2.5 py-1 rounded-md bg-brand-tint text-brand-primary text-xs font-semibold mb-2">Surakarta – Nusukan, Banjarsari</span>
+                                    <h3 class="font-display text-xl font-bold text-slate-900">Cabang Nusukan / Ngemplak</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">Sejati Digital Printing &amp; Foto – Nusukan / Ngemplak</p>
+                                </div>
+                            </div>
+                            <p class="text-slate-600 text-sm flex items-start gap-2.5 leading-relaxed mb-6">
+                                <svg class="w-5 h-5 text-brand-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                <span>Jl. Letjend Sutoyo No. 31, Nusukan, Banjarsari, Kota Surakarta</span>
+                            </p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-slate-100">
+                            <a href="https://wa.me/6285716177174?text=Halo%20Admin%20Sejati%20Nusukan%20%2F%20Ngemplak%2C%20saya%20mau%20tanya%20order%20cetak%2Ffoto." target="_blank" rel="noopener noreferrer"
+                               class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm transition-colors">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+                                Order via WA Nusukan
+                            </a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Sejati+Digital+Printing+%26+Foto+Jl.+Letjend+Sutoyo+No.+31+Nusukan+Banjarsari+Surakarta" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition-colors">
+                                Google Maps
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Branch 3: Pasar Kliwon -->
+                    <article class="flex flex-col justify-between p-6 md:p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div>
+                            <div class="flex items-start justify-between gap-4 mb-4">
+                                <div>
+                                    <span class="inline-block px-2.5 py-1 rounded-md bg-brand-tint text-brand-primary text-xs font-semibold mb-2">Surakarta – Pasar Kliwon</span>
+                                    <h3 class="font-display text-xl font-bold text-slate-900">Cabang Pasar Kliwon</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">Sejati Digital Printing &amp; Foto – Pasar Kliwon</p>
+                                </div>
+                            </div>
+                            <p class="text-slate-600 text-sm flex items-start gap-2.5 leading-relaxed mb-6">
+                                <svg class="w-5 h-5 text-brand-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                <span>Jl. Kapten Mulyadi No. 237, Ps. Kliwon, Kec. Ps. Kliwon, Kota Surakarta, Jawa Tengah 57133</span>
+                            </p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-slate-100">
+                            <a href="https://wa.me/62881080168163?text=Halo%20Admin%20Sejati%20Pasar%20Kliwon%2C%20saya%20mau%20tanya%20order%20cetak%2Ffoto." target="_blank" rel="noopener noreferrer"
+                               class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm transition-colors">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+                                Order via WA Pasar Kliwon
+                            </a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Sejati+Digital+Printing+%26+Foto+Solo+pasar+kliwon+Jl.+Kapten+Mulyadi+No.237+Surakarta" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition-colors">
+                                Google Maps
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Branch 4: Wonogiri -->
+                    <article class="flex flex-col justify-between p-6 md:p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div>
+                            <div class="flex items-start justify-between gap-4 mb-4">
+                                <div>
+                                    <span class="inline-block px-2.5 py-1 rounded-md bg-brand-tint text-brand-primary text-xs font-semibold mb-2">Wonogiri Regency</span>
+                                    <h3 class="font-display text-xl font-bold text-slate-900">Cabang Wonogiri</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">Sampurna Digital Printing &amp; Foto</p>
+                                </div>
+                            </div>
+                            <p class="text-slate-600 text-sm flex items-start gap-2.5 leading-relaxed mb-6">
+                                <svg class="w-5 h-5 text-brand-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                <span>Wonogiri Regency, Jawa Tengah</span>
+                            </p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-slate-100">
+                            <a href="https://wa.me/6281227940438?text=Halo%20Admin%20Sampurna%20Wonogiri%2C%20saya%20mau%20tanya%20order%20cetak%2Ffoto." target="_blank" rel="noopener noreferrer"
+                               class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm transition-colors">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+                                Order via WA Wonogiri
+                            </a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Sampurna+Digital+Printing+%26+Foto+Wonogiri" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition-colors">
+                                Google Maps
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PAYMENT METHODS SECTION -->
+        <section id="pembayaran" class="py-16 bg-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Transaksi Mudah</span>
+                <h2 class="font-display text-2xl md:text-3xl font-bold text-slate-900 mt-2">Metode Pembayaran</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base max-w-xl mx-auto">
+                    Kami mendukung berbagai pilihan pembayaran praktis untuk pemesanan langsung di cabang maupun secara online.
+                </p>
+
+                <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4">
+                    <!-- Tunai -->
+                    <div class="flex flex-col items-center justify-center gap-2 p-5 rounded-2xl bg-brand-tint/50 border border-green-200/70">
+                        <svg class="w-7 h-7 text-brand-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                        <span class="font-bold text-slate-800 text-sm">Tunai</span>
+                    </div>
+
+                    <!-- QRIS -->
+                    <div class="flex flex-col items-center justify-center gap-2 p-5 rounded-2xl bg-brand-tint/50 border border-green-200/70">
+                        <svg class="w-7 h-7 text-brand-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"/>
+                        </svg>
+                        <span class="font-bold text-slate-800 text-sm">QRIS</span>
+                    </div>
+
+                    <!-- e-Wallet -->
+                    <div class="flex flex-col items-center justify-center gap-2 p-5 rounded-2xl bg-brand-tint/50 border border-green-200/70">
+                        <svg class="w-7 h-7 text-brand-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                        <span class="font-bold text-slate-800 text-sm">e-Wallet</span>
+                    </div>
+
+                    <!-- Transfer Bank (BCA) -->
+                    <div class="flex flex-col items-center justify-center gap-2 p-5 rounded-2xl bg-brand-tint/50 border border-green-200/70">
+                        <svg class="w-7 h-7 text-brand-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/>
+                        </svg>
+                        <span class="font-bold text-slate-800 text-sm">Transfer Bank (BCA)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. GENERAL FAQ ACCORDION -->
+        <section id="faq" class="py-16 md:py-24 bg-slate-50 border-t border-slate-100">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10 md:mb-12">
+                    <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Informasi</span>
+                    <h2 class="font-display text-3xl font-bold text-slate-900 mt-2">Pertanyaan Umum</h2>
+                    <p class="text-slate-600 mt-2 text-sm sm:text-base">Jawaban singkat seputar file desain, pemesanan online, pembayaran, dan jam operasional.</p>
+                </div>
+
+                <div class="space-y-3" id="faqAccordion">
+                    <!-- FAQ 1: File Formats -->
+                    <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left font-semibold text-slate-900 hover:text-brand-primary transition-colors">
+                            <span>Format file apa saja yang siap dicetak?</span>
+                            <svg class="faq-icon w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer px-5 text-sm text-slate-600 leading-relaxed">
+                            <p class="pb-5">Untuk hasil cetak paling tajam dan presisi, kami menyarankan format <strong>PDF</strong>, <strong>PNG</strong> (resolusi tinggi), atau <strong>CDR</strong> (CorelDRAW). Pastikan teks sudah di-<em>convert to curves</em> dan warna sesuai kebutuhan cetak.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2: Online Ordering -->
+                    <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left font-semibold text-slate-900 hover:text-brand-primary transition-colors">
+                            <span>Apakah bisa pesan secara online tanpa datang ke toko?</span>
+                            <svg class="faq-icon w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer px-5 text-sm text-slate-600 leading-relaxed">
+                            <p class="pb-5">Tentu bisa. Anda cukup memilih cabang terdekat pada bagian lokasi di atas, lalu kirim detail pesanan dan file desain melalui tombol WhatsApp cabang tersebut. Setelah pesanan selesai, Anda dapat mengambil langsung di cabang atau menggunakan layanan kurir instan.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3: Payment Methods -->
+                    <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left font-semibold text-slate-900 hover:text-brand-primary transition-colors">
+                            <span>Apa saja metode pembayaran yang tersedia?</span>
+                            <svg class="faq-icon w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer px-5 text-sm text-slate-600 leading-relaxed">
+                            <p class="pb-5">Kami menerima pembayaran melalui <strong>Tunai</strong>, <strong>QRIS</strong>, <strong>e-Wallet</strong>, dan <strong>Transfer Bank (BCA)</strong>.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4: Operating Hours -->
+                    <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left font-semibold text-slate-900 hover:text-brand-primary transition-colors">
+                            <span>Kapan jam operasional masing-masing cabang?</span>
+                            <svg class="faq-icon w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer px-5 text-sm text-slate-600 leading-relaxed">
+                            <p class="pb-5">Jam operasional mengikuti informasi terbaru di <strong>Google Business Profile</strong> masing-masing cabang, karena dapat mengalami penyesuaian pada hari libur atau momen/acara tertentu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-slate-900 text-slate-300 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-slate-800">
+                <div>
+                    <div class="bg-black rounded-xl px-3 py-2 inline-flex items-center border border-slate-800 mb-3">
+                        <img src="1.jpg" alt="Sejati Digital Printing & Foto Logo" class="h-10 w-auto object-contain block">
+                    </div>
+                    <h2 class="font-display text-lg font-bold text-white">Sejati Digital Printing &amp; Foto</h2>
+                    <p class="text-sm text-brand-hover font-medium mt-1">
+                        Digital Printing Solo &bull; Printing Solo &bull; Percetakan Wonogiri
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                    <a href="#cabang" class="hover:text-white transition-colors">Cabang Sumber</a>
+                    <a href="#cabang" class="hover:text-white transition-colors">Cabang Nusukan / Ngemplak</a>
+                    <a href="#cabang" class="hover:text-white transition-colors">Cabang Pasar Kliwon</a>
+                    <a href="#cabang" class="hover:text-white transition-colors">Cabang Wonogiri</a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 Sejati Digital Printing &amp; Foto. Seluruh hak cipta dilindungi.</p>
+                <p>Solo Raya &amp; Wonogiri, Jawa Tengah</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE ORDER MESSAGE GENERATOR MODAL -->
+    <div id="orderModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="relative w-full max-w-lg rounded-2xl bg-white shadow-2xl border border-slate-100 overflow-hidden">
+            <!-- Modal Header -->
+            <div class="flex items-center justify-between px-6 py-4 bg-brand-tint/60 border-b border-green-100">
+                <div>
+                    <h3 id="modalTitle" class="font-display text-lg font-bold text-slate-900">Buat Pesan Order WhatsApp</h3>
+                    <p class="text-xs text-slate-600">Pilih cabang &amp; layanan untuk pesan otomatis siap kirim</p>
+                </div>
+                <button type="button" onclick="closeOrderModal()" class="p-2 rounded-lg text-slate-500 hover:bg-white hover:text-slate-800 transition-colors" aria-label="Tutup">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <form id="orderForm" class="p-6 space-y-4">
+                <div>
+                    <label for="branchSelect" class="block text-sm font-semibold text-slate-700 mb-1.5">1. Pilih Cabang</label>
+                    <select id="branchSelect" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary">
+                        <option value="Sejati Sumber|62882003849404">Cabang Sumber — Surakarta – Sumber, Banjarsari (Jl. Letjen Suprapto No. 51)</option>
+                        <option value="Sejati Nusukan / Ngemplak|6285716177174">Cabang Nusukan / Ngemplak — Surakarta – Nusukan, Banjarsari (Jl. Letjend Sutoyo No. 31)</option>
+                        <option value="Sejati Pasar Kliwon|62881080168163">Cabang Pasar Kliwon — Surakarta – Pasar Kliwon (Jl. Kapten Mulyadi No. 237)</option>
+                        <option value="Sampurna Wonogiri|6281227940438">Cabang Wonogiri — Sampurna Digital Printing &amp; Foto (Wonogiri Regency)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="serviceSelect" class="block text-sm font-semibold text-slate-700 mb-1.5">2. Pilih Layanan</label>
+                    <select id="serviceSelect" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary">
+                        <option value="Cetak Banner / MMT / X-Banner">Cetak Banner, MMT &amp; X-Banner</option>
+                        <option value="Stiker Kemasan (Chromo / Vinyl / Kiss Cut / Die Cut)">Stiker Kemasan (Chromo, Vinyl, Kiss Cut / Die Cut)</option>
+                        <option value="Digital Print A3+ (Brosur / Poster / Kartu Nama / Undangan)">Digital Print A3+</option>
+                        <option value="Cetak Kaos DTF">Cetak Kaos DTF</option>
+                        <option value="Lanyard / ID Card / Merchandise">Lanyard, ID Card &amp; Merchandise</option>
+                        <option value="Foto Studio (Pas Foto / Studio)">Foto Studio (Pas Foto &amp; Studio)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="orderNotes" class="block text-sm font-semibold text-slate-700 mb-1.5">3. Catatan Singkat (Ukuran / Jumlah / File)</label>
+                    <textarea id="orderNotes" rows="3" placeholder="Contoh: Banner 2x1 meter, 2 pcs, file PDF sudah siap..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary"></textarea>
+                </div>
+
+                <!-- Live Message Preview -->
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 block mb-1">Pratinjau Pesan WhatsApp:</span>
+                    <p id="messagePreview" class="text-xs text-slate-700 whitespace-pre-line leading-relaxed"></p>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                    <a id="sendWaButton" href="#" target="_blank" rel="noopener noreferrer"
+                       class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm shadow-sm transition-colors">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+                        Kirim ke WhatsApp
+                    </a>
+                    <button type="button" onclick="copyOrderMessage()" id="copyBtn"
+                            class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition-colors">
+                        Salin Pesan
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // FAQ Accordion Logic
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.closest('.faq-item');
+                const isActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Order Message Generator Modal Logic
+        const modal = document.getElementById('orderModal');
+        const branchSelect = document.getElementById('branchSelect');
+        const serviceSelect = document.getElementById('serviceSelect');
+        const orderNotes = document.getElementById('orderNotes');
+        const messagePreview = document.getElementById('messagePreview');
+        const sendWaButton = document.getElementById('sendWaButton');
+        const copyBtn = document.getElementById('copyBtn');
+
+        function buildMessage() {
+            const [branchName, waNumber] = branchSelect.value.split('|');
+            const service = serviceSelect.value;
+            const note = orderNotes.value.trim();
+
+            let msg = `Halo Admin ${branchName}, saya ingin tanya/order:\n• Layanan: ${service}`;
+            if (note) {
+                msg += `\n• Detail: ${note}`;
+            }
+            msg += `\n\nMohon info estimasi harga dan pengerjaannya. Terima kasih!`;
+
+            messagePreview.textContent = msg;
+            sendWaButton.href = `https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`;
+        }
+
+        function openOrderModal() {
+            buildMessage();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeOrderModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Close modal when clicking backdrop
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeOrderModal();
+        });
+
+        // Copy message using execCommand for iframe compatibility
+        function copyOrderMessage() {
+            const text = messagePreview.textContent;
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+                document.execCommand('copy');
+                copyBtn.textContent = 'Tersalin!';
+                setTimeout(() => { copyBtn.textContent = 'Salin Pesan'; }, 1800);
+            } catch (err) {
+                copyBtn.textContent = 'Gagal menyalin';
+                setTimeout(() => { copyBtn.textContent = 'Salin Pesan'; }, 1800);
+            }
+            document.body.removeChild(temp);
+        }
+
+        branchSelect.addEventListener('change', buildMessage);
+        serviceSelect.addEventListener('change', buildMessage);
+        orderNotes.addEventListener('input', buildMessage);
+
+        // Initialize preview on load
+        buildMessage();
+    </script>
+</body>
+</html>
