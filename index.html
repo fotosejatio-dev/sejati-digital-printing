@@ -35,10 +35,10 @@
                     },
                     colors: {
                         brand: {
-                            primary: '#2E7D32',   // Leaf green primary
-                            hover: '#4CAF50',     // Leaf green hover
-                            tint: '#E8F5E9',      // Soft green tint
-                            dark: '#1B5E20',      // Deeper green accent
+                            primary: '#2E7D32',
+                            hover: '#4CAF50',
+                            tint: '#E8F5E9',
+                            dark: '#1B5E20',
                         }
                     }
                 }
@@ -130,7 +130,6 @@
     </script>
 
     <style>
-        /* Smooth FAQ accordion animation */
         .faq-answer {
             max-height: 0;
             overflow: hidden;
@@ -153,7 +152,7 @@
     <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20 md:h-24">
-                <!-- Brand Logo (White Background for PNG, +25% larger) -->
+                <!-- Brand Logo (+25% larger) -->
                 <a href="#" class="flex items-center gap-3 group" aria-label="Sejati Digital Printing & Foto">
                     <div class="bg-white rounded-xl px-3 py-1.5 shadow-sm flex items-center justify-center border border-slate-200">
                         <img src="1.png" alt="Sejati Digital Printing & Foto Logo" class="h-[50px] w-auto object-contain block">
@@ -164,98 +163,4 @@
                 <nav class="hidden md:flex items-center gap-4 text-sm font-medium text-slate-600">
                     <span class="text-slate-300 select-none" aria-hidden="true">|</span>
                     <a href="#cabang" class="hover:text-brand-primary transition-colors">Cabang</a>
-                    <span class="text-slate-300 select-none" aria-hidden="true">|</span>
-                    <a href="#layanan" class="hover:text-brand-primary transition-colors">Layanan</a>
-                    <span class="text-slate-300 select-none" aria-hidden="true">|</span>
-                    <a href="#pembayaran" class="hover:text-brand-primary transition-colors">Pembayaran</a>
-                    <span class="text-slate-300 select-none" aria-hidden="true">|</span>
-                    <a href="#faq" class="hover:text-brand-primary transition-colors">FAQ</a>
-                    <span class="text-slate-300 select-none" aria-hidden="true">|</span>
-                    <a href="#kritik-saran" class="hover:text-brand-primary transition-colors">Kritik &amp; Saran</a>
-                    <span class="text-slate-300 select-none" aria-hidden="true">|</span>
-                </nav>
-
-                <!-- Action Buttons -->
-                <div class="flex items-center gap-2">
-                    <button type="button" onclick="openOrderModal()" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl text-sm font-semibold text-brand-primary bg-brand-tint hover:bg-green-100 transition-colors">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
-                        </svg>
-                        Buat Pesan WA
-                    </button>
-                    <a href="#cabang" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-brand-primary hover:bg-brand-hover shadow-sm transition-all">
-                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.01c-.24.67-1.38 1.28-1.91 1.36-.49.07-1.12.1-1.8-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.18-4.92-4.37-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.38.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 1.99.89 2.13.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.72-.84.91-1.12.19-.29.38-.24.64-.14.26.1 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.7-.17 1.37z"/>
-                        </svg>
-                        Order via WA
-                    </a>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <!-- 2. HERO SECTION -->
-        <section class="relative overflow-hidden bg-gradient-to-b from-brand-tint/60 via-white to-white pt-12 pb-10 md:pt-16 md:pb-12 border-b border-slate-200">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <!-- Strong Local SEO H1 -->
-                <h1 class="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight max-w-5xl mx-auto leading-tight">
-                    Digital Printing &amp; Foto Andalan<br class="hidden sm:inline"> di Solo Raya &amp; Wonogiri
-                </h1>
-
-                <!-- Tagline -->
-                <p class="mt-4 font-display text-lg sm:text-xl font-bold text-brand-primary tracking-wide">
-                    &ldquo;Apapun kebutuhan cetakmu, Sejati solusinya!&rdquo;
-                </p>
-
-                <!-- Concise Indonesian Value Proposition -->
-                <p class="mt-4 text-sm sm:text-base text-slate-600 max-w-4xl mx-auto leading-relaxed">
-                    Cetak cepat, warna tajam, dan harga transparan untuk kebutuhan bisnis, event, hingga personal.<br class="hidden sm:inline">
-                    Kirim file desain Anda dan order langsung melalui WhatsApp cabang terdekat.
-                </p>
-            </div>
-        </section>
-
-        <!-- 3. BRANCHES SECTION -->
-        <section id="cabang" class="pt-10 pb-10 md:pt-14 md:pb-12 bg-white">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center max-w-2xl mx-auto mb-10 md:mb-12">
-                    <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Lokasi &amp; Kontak</span>
-                    <h2 class="font-display text-3xl md:text-4xl font-bold text-slate-900 mt-2">Pilih Cabang Terdekat</h2>
-                    <p class="text-slate-600 mt-3 text-base">
-                        Kami hadir di 3 titik strategis Kota Surakarta (Solo) dan 1 cabang di Kabupaten Wonogiri untuk melayani pesanan lebih cepat.
-                    </p>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6">
-                    <!-- Branch 1: Sumber -->
-                    <article class="p-5 md:p-6 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
-                        <div class="mb-3">
-                            <span class="inline-block px-2 py-0.5 rounded-md bg-brand-tint text-brand-primary text-xs font-semibold mb-1.5">Surakarta – Sumber, Banjarsari</span>
-                            <h3 class="font-display text-lg font-bold text-slate-900">Cabang Sumber</h3>
-                            <p class="text-xs text-slate-500">Sejati Digital Printing &amp; Foto – Sumber</p>
-                        </div>
-                        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-                            <div class="space-y-2.5 text-slate-600 text-sm">
-                                <p class="flex items-start gap-2 leading-snug">
-                                    <svg class="w-4 h-4 text-brand-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
-                                    </svg>
-                                    <span>Jl. Letjen Suprapto No. 51, Sumber, Banjarsari, Kota Surakarta</span>
-                                </p>
-                                <div class="flex items-start gap-2 leading-snug">
-                                    <svg class="w-4 h-4 text-brand-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                                    </svg>
-                                    <div>
-                                        <p><span class="font-semibold text-slate-700">Senin – Sabtu:</span> 07:00 – 21:00</p>
-                                        <p><span class="font-semibold text-slate-700">Minggu:</span> 08:00 – 17:00</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="flex flex-col gap-2 shrink-0 sm:w-44">
-                                <a href="https://wa.me/62882003849404?text=Halo%20Admin%20Sejati%20Sumber%2C%20saya%20mau%20tanya%20order%20cetak%2Ffoto." target="_blank" rel="noopener noreferrer"
-                                   class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-xs transition-colors">
-                                    <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
-                                        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.01c-.24.67-1.38 1.28-1.91 1.36-.49.07-1.12.1-1.8-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.18-4.92-4.37-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.38.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 1.99.89 2.13.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.7
+                    <span class="text-slate-300 select
