@@ -383,12 +383,12 @@
                         </button>
                         <div class="faq-answer px-6 text-sm text-slate-600 leading-relaxed"><div class="pb-4">Kami menerima pembayaran melalui <strong>Tunai, QRIS, e-Wallet, dan Transfer Bank (BCA)</strong>.</div></div>
                     </div>
-                    <div class="faq-item rounded-2xl bg-white border border-slate-200 overflow-hidden">
+                                       <div class="faq-item rounded-2xl bg-white border border-slate-200 overflow-hidden">
                         <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-slate-800 hover:text-brand-primary transition-colors">
                             <span>Kapan jam operasional masing-masing cabang?</span>
                             <svg class="faq-icon w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
                         </button>
-                        <div class="faq-answer px-6 text-sm text-slate-600 leading-relaxed"><div class="pb-4"><strong>Sumber &amp; Pasar Kliwon:</strong> Senin–Sabtu 07:00–21:00, Minggu 08:00–17:00.<br><strong>Sutoyo (Ngemplak):</strong> Setiap hari 07:00–21:00.<br><strong>Wonogiri (Sampurna):</strong> Setiap hari 08:00–17:00.</div></div>
+                        <div class="faq-answer px-6 text-sm text-slate-600 leading-relaxed"><div class="pb-4"><strong>Sumber &amp; Pasar Kliwon:</strong> Senin–Sabtu 07:00–21:00, Minggu 08:00–17:00.<br><strong>Sutoyo (Ngemplak):</strong> Setiap hari 07:00–21:00.<br><strong>Wonogiri (Sampurna):</strong> Setiap hari 08:00–17:00.<br><br><em class="text-slate-500">Catatan: Sehubungan dengan hari raya atau tanggal tertentu, jam buka mungkin berubah. Harap pastikan kembali jam operasional terbaru di <strong>Google Maps</strong>.</em></div></div>
                     </div>
                 </div>
             </div>
@@ -484,7 +484,20 @@
     </div>
 
     <script>
-        function toggleFaq(button) { button.closest('.faq-item').classList.toggle('active'); }
+        function toggleFaq(button) {
+            const currentItem = button.closest('.faq-item');
+            const isActive = currentItem.classList.contains('active');
+
+            // Close all FAQ items first
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Open the clicked item only if it wasn't already open
+            if (!isActive) {
+                currentItem.classList.add('active');
+            }
+        }
         function openOrderModal() { const m = document.getElementById('orderModal'); m.classList.remove('hidden'); m.classList.add('flex'); }
         function closeOrderModal() { const m = document.getElementById('orderModal'); m.classList.add('hidden'); m.classList.remove('flex'); }
         function sendWhatsAppOrder(e) {
